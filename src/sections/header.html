@@ -1,0 +1,46 @@
+<header class="apple-nav sticky top-0 z-50 w-full h-12">
+    <nav class="max-w-[1024px] mx-auto h-full px-4 flex items-center justify-between">
+      <!-- Fartni Logo -->
+      <a href="#top" class="flex items-center justify-center p-1 hover:opacity-75 transition-opacity" aria-label="الرئيسية فرتني">
+        <img src="images/logo-1.png" alt="شعار فرتني" class="h-7 w-auto object-contain" onerror="this.outerHTML='<span class=\'font-bold text-lg text-[#1d1d1f]\'>فرتني</span>'" />
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden md:flex items-center space-x-reverse space-x-7 text-[12px] text-[#1d1d1f]/85 font-medium">
+        <a href="#hero" class="hover:text-black transition-colors">الرئيسية</a>
+        <a href="#assembly" class="hover:text-black transition-colors">التركيب</a>
+        <a href="#moving" class="hover:text-black transition-colors">النقل</a>
+        <a href="#decor" class="hover:text-black transition-colors">التنسيق</a>
+        <a href="#lighting" class="hover:text-black transition-colors">الإضاءة</a>
+        <a href="#cleaning" class="hover:text-black transition-colors">العناية</a>
+        <a href="#plumbing" class="hover:text-black transition-colors">الصيانة</a>
+        <a href="#packages" class="hover:text-black transition-colors">الباقات</a>
+        <a href="#footer" class="hover:text-black transition-colors">تواصل معنا</a>
+      </div>
+
+      <!-- Right Icons: Search, Bag, Mobile Menu -->
+      <div class="flex items-center space-x-reverse space-x-1 md:space-x-2">
+        <button id="search-btn" class="p-2 text-[#1d1d1f] hover:opacity-65 transition-opacity" aria-label="بحث">
+          <svg class="w-[17px] h-[17px]" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+
+        <button id="bag-btn" class="p-2 text-[#1d1d1f] hover:opacity-65 transition-opacity" aria-label="سلة الطلبات">
+          <svg class="w-[17px] h-[17px]" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path d="M6 8h12l1 12H5L6 8z" stroke-linejoin="round"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-linecap="round"></path>
+          </svg>
+        </button>
+
+        <!-- Two-line mobile menu toggle -->
+        <button id="menu-btn" class="md:hidden p-2 -ml-2 text-[#1d1d1f] hover:opacity-65 transition-opacity" aria-label="القائمة">
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <line x1="4" y1="8.5" x2="20" y2="8.5" stroke-linecap="round"></line>
+            <line x1="4" y1="15.5" x2="20" y2="15.5" stroke-linecap="round"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>

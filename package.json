@@ -1,0 +1,11 @@
+{
+  "name": "fartana",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs && tailwindcss -i tailwind.css -o dist/css/tailwind.css --minify",
+    "preview": "npm run build && npx serve dist"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

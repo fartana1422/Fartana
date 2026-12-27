@@ -1,0 +1,49 @@
+<section id="packages" class="w-full bg-white pt-10 md:pt-14 pb-10 text-center">
+      <div class="max-w-[980px] mx-auto px-5 mb-6">
+        <h2 class="text-[25px] sm:text-[32px] md:text-[38px] font-bold headline-tight text-[#1d1d1f]">باقات فرتني المتكاملة.</h2>
+      </div>
+
+      <!-- Snap-scrolling carousel -->
+      <div class="relative max-w-[1440px] mx-auto">
+        <div id="carousel-track" class="carousel-track items-center justify-start md:justify-center">
+          <!-- Right Card -->
+          <div class="carousel-card bg-gradient-to-b from-[#6fa39a] to-[#3c6e67] h-[340px] sm:h-[380px] flex flex-col justify-between p-6 text-white text-right" onclick="showToast('باقة ترتيب ونقل الأثاث')">
+            <div class="text-xs font-semibold opacity-90">فرتني</div>
+            <div>
+              <h3 class="text-2xl font-bold tracking-tight">باقة النقل والتجهيز</h3>
+              <p class="text-sm opacity-90 mt-1">نقل آمن مع تركيب كافة القطع.</p>
+            </div>
+          </div>
+
+          <!-- Center Featured Card -->
+          <div class="carousel-card bg-gradient-to-b from-[#3d2d7c] via-[#5d4aa8] to-[#1e1640] h-[360px] sm:h-[400px] flex flex-col justify-between p-6 text-white text-center ring-1 ring-black/10" onclick="showToast('باقة طراز الفناء الشاملة')">
+            <div class="flex flex-col items-center">
+              <div class="text-sm font-semibold tracking-tight opacity-95">فرتني بلس</div>
+              <h3 class="mt-2 text-2xl sm:text-[23px] font-bold leading-tight">طِرَازُ الْفِنَاءِ</h3>
+              <p class="text-[11px] mt-1 opacity-85">تنسيق المجالس وزخرفة الزوايا</p>
+            </div>
+            <div class="my-auto flex items-center justify-center">
+              <div class="w-28 h-28 rounded-full bg-gradient-to-tr from-[#d4af37] via-[#f7e7a9] to-[#b8860b] opacity-85 shadow-2xl"></div>
+            </div>
+            <a href="https://wa.me/212656897821" target="_blank" rel="noopener" class="mx-auto px-6 py-2 rounded-full bg-white text-black text-xs font-bold hover:bg-white/90 transition-colors inline-block">احجز الباقة</a>
+          </div>
+
+          <!-- Left Card -->
+          <div class="carousel-card bg-gradient-to-b from-[#0f294a] to-[#1e487a] h-[340px] sm:h-[380px] flex flex-col justify-between p-6 text-white text-right" onclick="showToast('باقة الصيانة والعناية الدورية')">
+            <div class="text-xs font-semibold opacity-90">فرتني</div>
+            <div>
+              <h3 class="text-2xl font-bold tracking-tight">باقة العناية الشاملة</h3>
+              <p class="text-sm opacity-90 mt-1">سباكة، إضاءة، وتنظيف عميق.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle arrow buttons for desktop -->
+        <button id="carousel-prev" class="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-md items-center justify-center hover:bg-white transition-colors" aria-label="السابق">
+          <svg class="w-5 h-5 text-[#1d1d1f]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="carousel-next" class="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-md items-center justify-center hover:bg-white transition-colors" aria-label="التالي">
+          <svg class="w-5 h-5 text-[#1d1d1f]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>

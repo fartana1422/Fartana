@@ -1,0 +1,47 @@
+<!-- Interactive Search Overlay -->
+  <div id="search-overlay" class="fixed inset-0 z-[60] bg-white/95 backdrop-blur-xl hidden opacity-0 transition-opacity duration-200">
+    <div class="max-w-[680px] mx-auto px-5 pt-6">
+      <div class="flex items-center justify-between border-b border-black/10 pb-3">
+        <div class="flex items-center flex-1 space-x-reverse space-x-3">
+          <svg class="w-5 h-5 text-[#6e6e73]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+          </svg>
+          <input id="search-input" type="text" placeholder="ابحث في خدمات فرتني" class="w-full bg-transparent text-xl outline-none text-[#1d1d1f] placeholder-[#86868b]" />
+        </div>
+        <button id="search-close" class="p-2 text-sm text-[#0071e3] font-medium">إلغاء</button>
+      </div>
+      <div class="mt-8">
+        <p class="text-xs font-medium text-[#6e6e73] tracking-wider mb-3">روابط سريعة</p>
+        <ul class="space-y-3 text-[14px] font-medium text-[#1d1d1f]">
+          <li><a href="#decor" class="search-link flex items-center space-x-reverse space-x-2 hover:text-[#0071e3]"><span>←</span><span>تنسيق اللوحات والزوايا</span></a></li>
+          <li><a href="#moving" class="search-link flex items-center space-x-reverse space-x-2 hover:text-[#0071e3]"><span>←</span><span>نقل وتجهيز الأثاث</span></a></li>
+          <li><a href="#lighting" class="search-link flex items-center space-x-reverse space-x-2 hover:text-[#0071e3]"><span>←</span><span>تركيب الإضاءة</span></a></li>
+          <li><a href="#assembly" class="search-link flex items-center space-x-reverse space-x-2 hover:text-[#0071e3]"><span>←</span><span>تجميع الأثاث الخشبي</span></a></li>
+          <li><a href="#plumbing" class="search-link flex items-center space-x-reverse space-x-2 hover:text-[#0071e3]"><span>←</span><span>أعمال السباكة والصيانة</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Mobile Menu Drawer -->
+  <div id="mobile-menu" class="fixed inset-0 z-[60] bg-white hidden opacity-0 transition-opacity duration-200 overflow-y-auto">
+    <div class="flex items-center justify-end h-12 px-4 border-b border-black/5">
+      <button id="menu-close" class="p-2 text-[#1d1d1f]" aria-label="إغلاق القائمة">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="px-8 py-6 space-y-4 text-[22px] font-semibold text-[#1d1d1f]">
+      <a href="#hero" class="mobile-link block hover:text-[#0071e3]">الرئيسية</a>
+      <a href="#decor" class="mobile-link block hover:text-[#0071e3]">تنسيق الزوايا</a>
+      <a href="#moving" class="mobile-link block hover:text-[#0071e3]">نقل الأثاث</a>
+      <a href="#lighting" class="mobile-link block hover:text-[#0071e3]">تركيب الإضاءة</a>
+      <a href="#tv" class="mobile-link block hover:text-[#0071e3]">تثبيت الشاشات</a>
+      <a href="#cleaning" class="mobile-link block hover:text-[#0071e3]">العناية والتنظيف</a>
+      <a href="#assembly" class="mobile-link block hover:text-[#0071e3]">تجميع الأثاث</a>
+      <a href="#plumbing" class="mobile-link block hover:text-[#0071e3]">أعمال السباكة</a>
+      <a href="#packages" class="mobile-link block hover:text-[#0071e3]">باقات فرتني</a>
+    </div>
+  </div>
